@@ -3,23 +3,45 @@ html,body{
     width: 100%;
     padding: 0;
     margin: 0;
+    background-color: #629327;
 }
 
 .container-start {
- display: grid;
- grid-template-rows: 1fr 2fr 1fr;
- border: 1px solid black;
- height: 100%;
+display: grid;
+grid-template-columns: 1fr 1fr;
+grid-template-rows: repeat(10, 1fr);
+grid-template-areas:
+"header header"
+"navbar navbar"
+"content1 content2"
+"footer footer";
 }
 
 header{
+    grid-area: header;
     border: 1px solid black;
 }
 
-main{
+nav{
+    grid-area: navbar;
     border: 1px solid black;
 }
+
+.content1{
+    grid-area: content1;
+    border: 1px solid black;
+}
+
+.content2{
+    grid-area: content2;
+    border: 1px solid black;
+}
+
 
 footer{
+    grid-area: footer;
     border: 1px solid black;
 }
+
+
+
