@@ -1,47 +1,64 @@
 html,body{
-    height: 100%;
-    width: 100%;
-    padding: 0;
+    height: 98.7%;
+    width: 99%;
+    padding: 5px;
     margin: 0;
-    background-color: #629327;
+    background-color: #749dff;
 }
 
 .container-start {
 display: grid;
-grid-template-columns: 1fr 1fr;
+grid-template-columns: 1fr;
 grid-template-rows: repeat(10, 1fr);
-grid-template-areas:
-"header header"
-"navbar navbar"
-"content1 content2"
-"footer footer";
+grid-template-columns: 1fr 1fr 1fr;
+height : 100%;
+gap: 5px;
 }
 
 header{
-    grid-area: header;
+    grid-column: span 3;
+    grid-row: span 2;
     border: 1px solid black;
 }
 
 nav{
-    grid-area: navbar;
+    padding-top: 30px;
+    padding-left: 100px;
+    text-align: center;
+    display: flex;
+    gap: 25%;  
+
+}
+nav, footer{
+    
     border: 1px solid black;
+    grid-column: span 3;
+    
+}
+
+.content1,.content2{
+    border: 1px solid black;
+    grid-row: span 6;
 }
 
 .content1{
-    grid-area: content1;
-    border: 1px solid black;
+    grid-column:span 1;
 }
 
 .content2{
-    grid-area: content2;
-    border: 1px solid black;
+    grid-column:span 2;
 }
 
 
-footer{
-    grid-area: footer;
-    border: 1px solid black;
-}
+
+
+
+
+
+
+
+
+
 
 
 
