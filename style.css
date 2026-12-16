@@ -44,4 +44,7 @@ footer{
 }
 
 
-.container-besök.oss
+.container-besökoss {
+    text-align: center;
+    padding: 30px;
+}
