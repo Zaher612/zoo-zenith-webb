@@ -1,32 +1,18 @@
-html,body{
-    height: 100%;
-    width: 100%;
-    padding: 0;
-    margin: 0;
-    background-color: #629327;
-}
 
-.container-start {
-display: grid;
-grid-template-columns: 1fr 1fr;
-grid-template-rows: repeat(10, 1fr);
-grid-template-areas:
-"header header"
-"navbar navbar"
-"content1 content2"
-"footer footer";
-}
+
 .container-invånare{
 display: grid;
 height: 100vh;
-grid-template-columns: 50% 50%;
-grid-template-rows: 2fr 2fr 2fr 2fr ;
+grid-template-columns: 25% 25% 25% 25%;
+grid-template-rows: 1fr 1fr 2fr 2fr 1fr;
 grid-template-areas: 
-"header header"
-"Main Main"
-"Main Main"
-"footer footer"
+"header header header header"
+"Navbar Navbar1 Navbar2 Navbar3"
+"Main Main Main1 Main1"
+"Main Main Main1 Main1"
+"footer footer footer footer"
 ;
+
 
 .header{
     grid-area: header;
@@ -41,35 +27,20 @@ grid-template-areas:
     grid-area: footer;
     background-color: rgb(66, 142, 142);
 }
+.Main1{
+    grid-area: Main1;
+    background-color: blue;
 }
-header{
-    grid-area: header;
-    border: 1px solid black;
+.Navbar{
+    grid-area: Navbar;
 }
-
-nav{
-    grid-area: navbar;
-    border: 1px solid black;
+.Navbar1{
+    grid-area: Navbar1;
 }
-
-.content1{
-    grid-area: content1;
-    border: 1px solid black;
+.Navbar2{
+    grid-area: Navbar2;
 }
-
-.content2{
-    grid-area: content2;
-    border: 1px solid black;
+.Navbar3{
+    grid-area: Navbar3;
 }
-
-
-footer{
-    grid-area: footer;
-    border: 1px solid black;
-}
-
-
-.container-besökoss {
-    text-align: center;
-    padding: 30px;
 }
