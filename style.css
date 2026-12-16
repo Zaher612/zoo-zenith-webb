@@ -1,7 +1,20 @@
+html,body{
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: #629327;
+}
+
 .container-start {
- display: grid;
- grid-template-columns: 1fr 1fr 1fr;
-  
+display: grid;
+grid-template-columns: 1fr 1fr;
+grid-template-rows: repeat(10, 1fr);
+grid-template-areas:
+"header header"
+"navbar navbar"
+"content1 content2"
+"footer footer";
 }
 .container-invånare{
 display: grid;
@@ -29,3 +42,31 @@ grid-template-areas:
     background-color: rgb(66, 142, 142);
 }
 }
+header{
+    grid-area: header;
+    border: 1px solid black;
+}
+
+nav{
+    grid-area: navbar;
+    border: 1px solid black;
+}
+
+.content1{
+    grid-area: content1;
+    border: 1px solid black;
+}
+
+.content2{
+    grid-area: content2;
+    border: 1px solid black;
+}
+
+
+footer{
+    grid-area: footer;
+    border: 1px solid black;
+}
+
+
+.container-besök.oss
