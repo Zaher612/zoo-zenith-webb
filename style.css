@@ -97,11 +97,11 @@ footer{
 .container-invånare{
 display: grid;
 height: 100vh;
-grid-template-columns: 25% 25% 25% 25%;
+grid-template-columns: repeat(4, 1fr);
 grid-template-rows: 2fr 1fr 2fr 2fr 1fr;
 grid-template-areas: 
 "header header header header"
-"Navbar Navbar1 Navbar2 Navbar3"
+"Navbar1 Navbar2 Navbar3 Navbar4"
 "Main Main Main1 Main1"
 "Main Main Main1 Main1"
 "footer footer footer footer"
@@ -116,5 +116,17 @@ grid-template-areas:
 }
 
 .Maininvånare1{
-    grid-area: Main ;
+    grid-area: Main1;
+    
+}
+
+.navbar1{
+    grid-area: navbar1;
+}
+.navbar2{
+    grid-area: navbar2;
+}.navbar3{
+    grid-area: navbar3;
+}.navbar4{
+    grid-area: navbar4;
 }
