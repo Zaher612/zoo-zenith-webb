@@ -86,7 +86,7 @@ nav, footer{
 display: grid;
 height: 100vh;
 grid-template-columns: 25% 25% 25% 25%;
-grid-template-rows: 1fr 1fr 2fr 2fr 1fr;
+grid-template-rows: 2fr 1fr 2fr 2fr 1fr;
 grid-template-areas: 
 "header header header header"
 "Navbar Navbar1 Navbar2 Navbar3"
@@ -96,33 +96,13 @@ grid-template-areas:
 ;
 
 
-.header{
-    grid-area: header;
-    background-color: rgb(159, 33, 33);
+
 }
-.Main{
+.Maininvånare{
     grid-area: Main;
     background-color: rgb(227, 31, 31);
 }
-.footer
-{
-    grid-area: footer;
-    background-color: rgb(66, 142, 142);
-}
-.Main1{
-    grid-area: Main1;
-    background-color: blue;
-}
-.Navbar{
-    grid-area: Navbar;
-}
-.Navbar1{
-    grid-area: Navbar1;
-}
-.Navbar2{
-    grid-area: Navbar2;
-}
-.Navbar3{
-    grid-area: Navbar3;
-}
+
+.Maininvånare1{
+    grid-area: Main ;
 }
